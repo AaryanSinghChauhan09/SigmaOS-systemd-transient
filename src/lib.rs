@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-systemd-transient: systemd transient component model.
 //!
 //! Real implementation: transients, events, validation, deterministic storage.
