@@ -1,6 +1,6 @@
 ---
 name: sigmaos-systemd-transient-maintenance
-description: Maintain SigmaOS-systemd-transient (system): systemd transient
+description: "Maintain SigmaOS-systemd-transient (system): systemd transient"
 ---
 
 # SigmaOS-systemd-transient Maintenance & Parity Skill
