@@ -263,12 +263,8 @@ mod tests {
         assert!(argv.contains(&"test-xyz.service".into()));
         assert!(argv.contains(&"--scope".into()));
         assert!(
-            argv.contains(
-                &"--property=MemoryMax=512M"
-                    .replace("=", "=")
-                    .as_str()
-                    .to_string()
-            ) || argv.iter().any(|a| a == "MemoryMax=512M")
+            argv.contains(&"--property=MemoryMax=512M".to_string())
+                || argv.iter().any(|a| a == "MemoryMax=512M")
         );
         assert!(argv.iter().any(|a| a == "FOO=bar"));
         assert_eq!(argv.last().unwrap(), "hi");
