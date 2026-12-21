@@ -7,7 +7,7 @@ description = "systemd transient"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-systemd-transient"]
 depends_on = []
 
 [maturity]
