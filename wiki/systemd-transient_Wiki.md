@@ -4,7 +4,7 @@ systemd transient
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-systemd-transient`
 - **Maturity:** Implemented
 - **Language:** rust
 
